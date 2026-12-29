@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange)
 ![JupyterLab](https://img.shields.io/badge/JupyterLab-Notebook-orange)
-![Status](https://img.shields.io/badge/Status-Planning-yellow)
+![Status](https://img.shields.io/badge/Status-Finished-green)
 
 ## Project Overview
 
@@ -51,20 +51,6 @@ control. Download the CSV file from Kaggle and place it in:
 
 `data/raw/public_data_waste_fee.csv`
 
-## Planned Methodology
-
-1. Problem definition and feature analysis
-2. Independent training and test set preparation
-3. Exploratory data analysis and preprocessing
-4. Baseline and machine learning model selection
-5. Cross-validation and hyperparameter optimization
-6. Boosting and stacking ensemble methods
-7. Dimensionality reduction and comparative experiments
-8. Final model evaluation and statistical comparison
-9. Model interpretation and error analysis
-
-All data-dependent preprocessing steps will be fitted exclusively
-on training data to prevent data leakage.
 
 ## Technology Stack
 
@@ -122,42 +108,3 @@ Launch JupyterLab from the project root:
 ```bash
 jupyter lab
 ```
-
-## Project Progress
-
-- [x] Project requirements analysis
-- [x] Dataset selection and preliminary screening
-- [x] Development environment setup
-- [x] Git repository initialization
-- [ ] Supervisor approval
-- [ ] Final problem definition
-- [ ] Exploratory data analysis
-- [ ] Data preprocessing
-- [ ] Baseline model
-- [ ] Individual regression models
-- [ ] Boosting ensemble
-- [ ] Stacking ensemble
-- [ ] Hyperparameter optimization
-- [ ] Dimensionality reduction
-- [ ] Final evaluation and statistical comparison
-- [ ] Model interpretation and error analysis
-- [ ] Final documentation
-
-## Results
-
-Experimental results will be added after model development
-and evaluation.
-
-## References
-
-Di Foggia, G. (2022).
-Municipal waste management cost and fee schemes.
-Mendeley Data, V1.
-
-https://doi.org/10.17632/w5f9kg7743.1
-
-## Project Status
-
-Planning and environment preparation.
-
-Full implementation will begin after supervisor approval.
