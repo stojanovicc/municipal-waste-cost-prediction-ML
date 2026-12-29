@@ -15,3 +15,6 @@ dependencies:
   - jupyterlab=4.6.6
   - ipykernel=7.3.0
   - openpyxl=3.1.5
+  - pip
+  - pip:
+      - shap==0.54.1
