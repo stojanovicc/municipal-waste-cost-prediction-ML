@@ -50,9 +50,7 @@ Each observation represents an Italian municipality.
 ### Data Sources
 
 - [Kaggle Dataset](https://www.kaggle.com/datasets/shashwatwork/municipal-waste-management-cost-prediction)
-- [Original Research Dataset — Giacomo Di Foggia](https://doi.org/10.17632/w5f9kg7743.1)
 
-The original dataset is excluded from version control.
 Download the CSV file from Kaggle and place it in the following location.
 
 `data/raw/public_data_waste_fee.csv`
