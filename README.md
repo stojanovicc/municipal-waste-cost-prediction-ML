@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange)
 ![JupyterLab](https://img.shields.io/badge/JupyterLab-Notebook-orange)
-![Status](https://img.shields.io/badge/Status-Planning-yellow)
+![Status](https://img.shields.io/badge/Status-Finished-green)
 
 ## Project Overview
 
